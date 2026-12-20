@@ -3,11 +3,6 @@
   become: true
   
   tasks:
-    - name: Install neofetch
-      apt:
-        name: neofetch
-        state: latest
-        
     - name: Install crowdsec
       apt:
         name: crowdsec
