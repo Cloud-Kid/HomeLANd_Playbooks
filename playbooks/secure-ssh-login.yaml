@@ -1,9 +1,8 @@
 ---
 - hosts: all
-
   become: true
+  
   tasks:
-
     - name: Disable SSHd root login
       lineinfile:
         path: /etc/ssh/sshd_config
